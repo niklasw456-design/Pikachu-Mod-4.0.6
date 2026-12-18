@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "de.texturemixer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AbstractSoundInstanceMixin",
+    "EntityRendererMixin",
+    "TotemParticleMixin",
+    "KillFxMixin",
+    "RocketTrailMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "texturemixer",
+  "version": "${version}",
+  "name": "Pikachu Mod",
+  "icon": "assets/texturemixer/icon.png",
+  "description": "Erkennt Texturepacks im resourcepacks-Ordner und lässt dich pro Gegenstand (Schwerter, Rüstung, Crystals, Totem (Textur und Sound), Tränke, ...) wählen, aus welchem Pack die Textur kommt.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.texturemixer.TextureMixerMain"
+    ],
+    "client": [
+      "de.texturemixer.TextureMixerClient"
+    ],
+    "modmenu": [
+      "de.texturemixer.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "texturemixer.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
